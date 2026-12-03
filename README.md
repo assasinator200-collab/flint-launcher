@@ -4,7 +4,7 @@
 
 ## Скачать и запустить
 
-1. Откройте [релиз BETA 1.0](../../releases/tag/v1.0.0-beta.2).
+1. Откройте [релиз BETA 1.0](../../releases/tag/v1.0.0-beta.3).
 2. В разделе **Assets** скачайте **Flint-Launcher-BETA-1.0-Windows-x64.zip**.
 3. Распакуйте архив и запустите **Flint Launcher.exe**.
 
